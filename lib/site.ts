@@ -56,6 +56,7 @@ export type Study = {
   flow: string[];
   image: string;
   imageAlt: string;
+  liveShots?: { src: string; alt: string }[];
   sections: { heading: string; paragraphs: string[] }[];
   links?: { label: string; href: string }[];
 };
@@ -75,6 +76,16 @@ export const studies: Study[] = [
     flow: ["Brand", "Catalog", "Product", "Cart", "Checkout"],
     image: "/work/shop-simon.jpg",
     imageAlt: "Line drawing of the Shop Simon storefront, with brand tiles and a Cyber Monday banner.",
+    liveShots: [
+      {
+        src: "/work/shop-simon-home.jpg",
+        alt: "Shop Simon homepage with the Cyber Monday banner and brand tiles for Adidas, Coach, Rudsak, Michael Kors, Under Armour, and Valentino.",
+      },
+      {
+        src: "/work/shop-simon-catalog.jpg",
+        alt: "Shop Simon women catalog with product photos of a Coach bag, a watch, a Coach satchel, and sunglasses.",
+      },
+    ],
     links: [{ label: "shop.simon.com", href: "https://shop.simon.com/" }],
     sections: [
       {
@@ -120,6 +131,20 @@ export const studies: Study[] = [
     flow: ["Community", "Floor plan", "Availability", "Tour", "Apply"],
     image: "/work/fair-hills.jpg",
     imageAlt: "Line drawing of the Fair Hills floor plan page for Pikes, Kilimanjaro, and Whitney.",
+    liveShots: [
+      {
+        src: "/work/fair-hills-home.jpg",
+        alt: "Fair Hills homepage with the line “Your home rediscovered” over a photo of the Williston community.",
+      },
+      {
+        src: "/work/fair-hills-plans.jpg",
+        alt: "Fair Hills floor plan cards for Pikes, Kilimanjaro, and Whitney, with beds, baths, and availability.",
+      },
+      {
+        src: "/work/fair-hills-amenities.jpg",
+        alt: "Fair Hills community amenities list beside a photo of the fitness center.",
+      },
+    ],
     links: [{ label: "fairhillsapts.com", href: "https://www.fairhillsapts.com/" }],
     sections: [
       {
@@ -165,6 +190,20 @@ export const studies: Study[] = [
     flow: ["Category", "Product", "Offer", "Cart", "Account"],
     image: "/work/amway.jpg",
     imageAlt: "Line drawing of the Amway homepage, with the membership offer and a shopping cart.",
+    liveShots: [
+      {
+        src: "/work/amway-home.jpg",
+        alt: "Amway homepage with the membership offer, product photography, search, and a shopping cart.",
+      },
+      {
+        src: "/work/amway-categories.jpg",
+        alt: "Amway shop-by-category tiles for nutrition, beauty, personal care, and home.",
+      },
+      {
+        src: "/work/amway-products.jpg",
+        alt: "Amway product circles for nutrition, beauty, personal care, home, and more.",
+      },
+    ],
     links: [{ label: "amway.com", href: "https://www.amway.com/en_US" }],
     sections: [
       {

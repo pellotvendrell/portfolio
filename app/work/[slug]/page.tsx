@@ -64,6 +64,47 @@ export default async function WorkPage({ params }: Props) {
           />
         </div>
 
+        {study.liveShots?.length ? (
+          <div className="mt-8">
+            <div className="flex items-baseline justify-between gap-4">
+              <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-quiet">
+                On the live site
+              </p>
+              {study.links?.[0] ? (
+                <a
+                  href={study.links[0].href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-mono text-[11px] uppercase tracking-[0.16em] text-bone underline-offset-4 hover:underline"
+                >
+                  {study.links[0].label}
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
+              ) : null}
+            </div>
+            <ul
+              className={`mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 lg:grid lg:overflow-visible ${
+                study.liveShots.length > 2 ? "lg:grid-cols-3" : "lg:grid-cols-2"
+              }`}
+            >
+              {study.liveShots.map((shot) => (
+                <li
+                  key={shot.src}
+                  className="relative aspect-[16/10] w-[min(78vw,22rem)] shrink-0 snap-start overflow-hidden border border-bone/15 lg:w-auto"
+                >
+                  <Image
+                    src={shot.src}
+                    alt={shot.alt}
+                    fill
+                    sizes="(min-width: 1024px) 24vw, 78vw"
+                    className="object-cover object-top"
+                  />
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
+
         <dl className="mt-10 grid gap-6 border-y border-bone/15 py-6 sm:grid-cols-3">
           <div>
             <dt className="font-mono text-[11px] uppercase tracking-[0.16em] text-quiet">
