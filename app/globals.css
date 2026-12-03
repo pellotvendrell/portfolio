@@ -1,26 +1,84 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --paper: #f3eee4;
+  --ink: #161c18;
+  --moss: #161c18;
+  --bone: #efe8da;
+  --signal: #e24a1b;
+  --quiet: #b7b1a4;
+  --line: rgba(239, 232, 218, 0.16);
+  --background: var(--moss);
+  --foreground: var(--bone);
 }
 
 @theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-moss: var(--moss);
+  --color-bone: var(--bone);
+  --color-signal: var(--signal);
+  --color-quiet: var(--quiet);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-serif: var(--font-fraunces), "Iowan Old Style", Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--moss);
+  color: var(--bone);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #e24a1b;
+  color: #fff8f4;
+}
+
+:focus-visible {
+  outline: 2px solid #e24a1b;
+  outline-offset: 3px;
+}
+
+.paper-panel {
+  background-color: var(--paper);
+  background-image: linear-gradient(180deg, rgba(22, 28, 24, 0.045), transparent 140px);
+}
+
+.field {
+  background-color: var(--moss);
+  background-image: radial-gradient(rgba(243, 238, 228, 0.055) 0.7px, transparent 0.7px);
+  background-size: 18px 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+
+  .paper-panel,
+  .field {
+    background: white;
+    color: black;
+  }
 }
