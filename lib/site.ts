@@ -74,7 +74,7 @@ export const studies: Study[] = [
     tags: ["E-commerce", "TypeScript", "React", "Catalog", "Checkout"],
     flow: ["Brand", "Catalog", "Product", "Cart", "Checkout"],
     image: "/work/shop-simon.jpg",
-    imageAlt: "Shop Simon storefront with brand tiles for Adidas, Coach, Rudsak, Michael Kors, Under Armour, and Valentino.",
+    imageAlt: "Line drawing of the Shop Simon storefront, with brand tiles and a Cyber Monday banner.",
     links: [{ label: "shop.simon.com", href: "https://shop.simon.com/" }],
     sections: [
       {
@@ -119,7 +119,7 @@ export const studies: Study[] = [
     tags: ["Web apps", "TypeScript", "React", "Leasing", "Booking"],
     flow: ["Community", "Floor plan", "Availability", "Tour", "Apply"],
     image: "/work/fair-hills.jpg",
-    imageAlt: "Fair Hills floor plan cards for Pikes, Kilimanjaro, and Whitney, with beds, baths, and availability.",
+    imageAlt: "Line drawing of the Fair Hills floor plan page for Pikes, Kilimanjaro, and Whitney.",
     links: [{ label: "fairhillsapts.com", href: "https://www.fairhillsapts.com/" }],
     sections: [
       {
@@ -164,7 +164,7 @@ export const studies: Study[] = [
     tags: ["E-commerce", "TypeScript", "React", "Catalog", "Membership"],
     flow: ["Category", "Product", "Offer", "Cart", "Account"],
     image: "/work/amway.jpg",
-    imageAlt: "Amway homepage with the membership offer, product photography, search, and a shopping cart.",
+    imageAlt: "Line drawing of the Amway homepage, with the membership offer and a shopping cart.",
     links: [{ label: "amway.com", href: "https://www.amway.com/en_US" }],
     sections: [
       {

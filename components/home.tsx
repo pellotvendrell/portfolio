@@ -1,6 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
-import { experience, links, practice, principles, profile, stack, studies } from "@/lib/site";
+import {
+  experience,
+  links,
+  practice,
+  principles,
+  profile,
+  stack,
+  studies,
+  type Study,
+} from "@/lib/site";
 
 function Label({ index, children }: { index: string; children: React.ReactNode }) {
   return (
@@ -11,6 +20,40 @@ function Label({ index, children }: { index: string; children: React.ReactNode }
       </span>
       {children}
     </p>
+  );
+}
+
+function WorkCard({ study }: { study: Study }) {
+  return (
+    <Link
+      href={`/work/${study.slug}`}
+      className="group flex flex-col border border-bone/15 bg-moss/40"
+    >
+      <span className="relative block aspect-[16/10] overflow-hidden border-b border-bone/15">
+        <Image
+          src={study.image}
+          alt={study.imageAlt}
+          fill
+          sizes="(min-width: 1024px) 36vw, (min-width: 640px) 50vw, 100vw"
+          className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+        />
+      </span>
+      <span className="flex flex-1 flex-col p-5 sm:p-6">
+        <span className="font-mono text-[11px] tracking-[0.14em] text-signal">
+          {study.index}
+        </span>
+        <span className="mt-3 block font-serif text-3xl tracking-[-0.03em] text-bone group-hover:text-white">
+          {study.title}
+        </span>
+        <span className="mt-3 block text-sm leading-6 text-quiet">{study.summary}</span>
+        <span className="mt-4 block font-mono text-[11px] uppercase tracking-[0.14em] text-bone/70">
+          {study.org}
+        </span>
+        <span className="mt-5 font-mono text-[11px] uppercase tracking-[0.14em] text-bone/50 group-hover:text-signal">
+          Read →
+        </span>
+      </span>
+    </Link>
   );
 }
 
@@ -38,36 +81,7 @@ export function Home() {
         <Label index="01">Selected work</Label>
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
           {studies.map((study) => (
-            <Link
-              key={study.slug}
-              href={`/work/${study.slug}`}
-              className="group flex flex-col border border-bone/15 bg-moss/40"
-            >
-              <span className="relative block aspect-[16/10] overflow-hidden border-b border-bone/15">
-                <Image
-                  src={study.image}
-                  alt={study.imageAlt}
-                  fill
-                  sizes="(min-width: 1024px) 36vw, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
-                />
-              </span>
-              <span className="flex flex-1 flex-col p-5 sm:p-6">
-                <span className="font-mono text-[11px] tracking-[0.14em] text-signal">
-                  {study.index}
-                </span>
-                <span className="mt-3 block font-serif text-3xl tracking-[-0.03em] text-bone group-hover:text-white">
-                  {study.title}
-                </span>
-                <span className="mt-3 block text-sm leading-6 text-quiet">{study.summary}</span>
-                <span className="mt-4 block font-mono text-[11px] uppercase tracking-[0.14em] text-bone/70">
-                  {study.org}
-                </span>
-                <span className="mt-5 font-mono text-[11px] uppercase tracking-[0.14em] text-bone/50 group-hover:text-signal">
-                  Read →
-                </span>
-              </span>
-            </Link>
+            <WorkCard key={study.slug} study={study} />
           ))}
         </div>
         <p className="mt-6 font-mono text-[11px] uppercase tracking-[0.16em] text-quiet">
