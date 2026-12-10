@@ -46,10 +46,20 @@ function WorkCard({ study }: { study: Study }) {
           {study.title}
         </span>
         <span className="mt-3 block text-sm leading-6 text-quiet">{study.summary}</span>
+        <span className="mt-4 flex flex-wrap gap-2">
+          {study.tags.map((tag) => (
+            <span
+              key={tag}
+              className="border border-bone/15 px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.12em] text-quiet"
+            >
+              {tag}
+            </span>
+          ))}
+        </span>
         <span className="mt-4 block font-mono text-[11px] uppercase tracking-[0.14em] text-bone/70">
           {study.org}
         </span>
-        <span className="mt-5 font-mono text-[11px] uppercase tracking-[0.14em] text-bone/50 group-hover:text-signal">
+        <span className="mt-auto pt-5 font-mono text-[11px] uppercase tracking-[0.14em] text-bone/50 group-hover:text-signal">
           Read →
         </span>
       </span>

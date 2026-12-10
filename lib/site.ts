@@ -236,8 +236,232 @@ export const studies: Study[] = [
     ],
   },
   {
-    slug: "serenima",
+    slug: "apm-help",
     index: "04",
+    title: "APM Help",
+    org: "APM Help",
+    role: "Webflow",
+    period: "Concept",
+    summary:
+      "Webflow concept for a property-management accounting firm: services, lead capture, and room to grow the content.",
+    lede: "APM Help books for property managers. The concept is a clearer front door: the services, the proof, and a consultation that starts from the real books.",
+    tags: ["Webflow", "CMS", "B2B", "Lead generation"],
+    flow: ["Service", "Proof", "Resource", "Consult"],
+    image: "/work/apm-help.jpg",
+    imageAlt:
+      "Line drawing of the APM Help homepage, with service tiles for property accounting, reporting, and owner statements.",
+    liveShots: [
+      {
+        src: "/work/apm-help-home.jpg",
+        alt: "APM Help homepage with the headline “Property management bookkeeping, handled daily,” a database-review button, and account charts.",
+      },
+      {
+        src: "/work/apm-help-services.jpg",
+        alt: "APM Help page comparing trust accounting and corporate accounting, each with a transaction table.",
+      },
+    ],
+    links: [{ label: "apmhelp.com", href: "https://www.apmhelp.com/" }],
+    sections: [
+      {
+        heading: "The problem",
+        paragraphs: [
+          "A property-management accounting firm sells several things at once: trust books, corporate books, clean-up, and software-specific work. If the homepage is a list of those names, a property manager still does not know where to start.",
+          "The useful visit ends in a conversation about the actual database, not a brochure download.",
+        ],
+      },
+      {
+        heading: "What I took on",
+        paragraphs: [
+          "A Webflow redesign concept for apmhelp.com. The drawing puts the services in one row, then the offer and the consultation. Behind that, a CMS can hold case studies and resources without a new template for every page.",
+          "The published site is a large Webflow implementation by Basil Design Company. This concept is the redesign direction. It is not a claim that I shipped that build.",
+        ],
+      },
+      {
+        heading: "How it is put together",
+        paragraphs: [
+          "Webflow and the Webflow CMS, with HTML, CSS, and JavaScript where a component needs them. Reusable sections, responsive layout, and a page structure that can be indexed.",
+          "The illustration is part of the brand, not a stock photo with a headline on it. Lead forms stay on the same offer the homepage already made.",
+        ],
+      },
+      {
+        heading: "The line I would not cross",
+        paragraphs: [
+          "A form that says “free database review” has to mean a look at the books, not a newsletter. The promise on the page and the form have to be the same offer.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "skh",
+    index: "05",
+    title: "SKH",
+    org: "SKH Family Law & Estate Planning",
+    role: "Webflow",
+    period: "Concept",
+    summary:
+      "Webflow concept for a family-law and estate-planning firm: service pages, consultation, and local search.",
+    lede: "SKH practices family law and estate planning. Someone in a hard moment needs the right practice, a reason to trust the firm, and a way to ask for a consultation.",
+    tags: ["Webflow", "CMS", "Local SEO", "Legal"],
+    flow: ["Practice", "Service", "Credibility", "Consult"],
+    image: "/work/skh.jpg",
+    imageAlt:
+      "Line drawing of the SKH homepage, with scales, a trust, a last will, and paths into trust planning, estate planning, probate, and family law.",
+    liveShots: [
+      {
+        src: "/work/skh-home.jpg",
+        alt: "SKH homepage with the headline “Your Trusted Partners in Family Law & Estate Planning” and an apply button.",
+      },
+      {
+        src: "/work/skh-estate.jpg",
+        alt: "SKH estate planning services page, with the practice introduction and a house photograph.",
+      },
+    ],
+    links: [{ label: "skhlawyers.com", href: "https://www.skhlawyers.com/" }],
+    sections: [
+      {
+        heading: "The problem",
+        paragraphs: [
+          "Family law and estate planning are different practices. A site that blends them into one mood board makes both harder to find.",
+          "The visit is local. The person needs the office, the service, and a consultation, not a national brand film.",
+        ],
+      },
+      {
+        heading: "What I took on",
+        paragraphs: [
+          "A Webflow redesign concept for skhlawyers.com. Structured service pages, a consultation path, CMS collections, and a content architecture meant for local search, including room for schema.",
+          "The published Webflow site — CMS, GSAP, custom JavaScript, schema markup, and the SEO migration — is by Serenity. The concept does not take that credit.",
+        ],
+      },
+      {
+        heading: "How it is put together",
+        paragraphs: [
+          "Webflow and the Webflow CMS, with JavaScript and GSAP for motion that stays behind the content. Service landing pages share a layout. Each practice still has its own page.",
+          "Responsive type, accessible navigation, and calls to action that say “consultation,” not a result the firm cannot promise on a homepage.",
+        ],
+      },
+      {
+        heading: "The line I would not cross",
+        paragraphs: [
+          "A law firm site that implies an outcome is worse than a plain one. The pages describe the practice. They do not predict a ruling, a settlement, or a will that “protects everything.”",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "hannah-florman",
+    index: "06",
+    title: "Hannah Florman",
+    org: "Hannah Florman Fine Jewelry",
+    role: "Webflow",
+    period: "Concept",
+    summary:
+      "Webflow concept for a luxury jeweler: collections, product storytelling, and a private inquiry.",
+    lede: "Hannah Florman is a fine-jewelry brand. The site has to feel like the work: quiet type, a way through the collections, and an inquiry that matches a private appointment.",
+    tags: ["Webflow", "Finsweet", "Luxury", "Catalog"],
+    flow: ["Collection", "Piece", "Story", "Inquire"],
+    image: "/work/hannah-florman.jpg",
+    imageAlt:
+      "Line drawing of the Hannah Florman homepage, with category tiles for rings, necklaces, earrings, and bracelets.",
+    liveShots: [
+      {
+        src: "/work/hannah-florman-home.jpg",
+        alt: "Hannah Florman homepage with a bridal ring photograph and a request for a private appointment.",
+      },
+      {
+        src: "/work/hannah-florman-jewelry.jpg",
+        alt: "Hannah Florman fine jewelry page with a portrait and an inquiry about custom fine jewelry.",
+      },
+    ],
+    links: [{ label: "hannahflorman.com", href: "https://www.hannahflorman.com/" }],
+    sections: [
+      {
+        heading: "The problem",
+        paragraphs: [
+          "Luxury retail still has to show the collection. A page that is only a portrait makes the brand look expensive and leaves the shopper with nowhere to go.",
+          "Custom jewelry is an appointment, not a cart full of coupons. The inquiry has to sound like that.",
+        ],
+      },
+      {
+        heading: "What I took on",
+        paragraphs: [
+          "A Webflow design concept for hannahflorman.com. Collection browsing, reusable components, CSS Grid, and a customer inquiry. The drawing keeps rings, necklaces, earrings, and bracelets one click from the homepage.",
+          "The published site — Webflow, Finsweet, custom code, collections, forms, and responsive interactions — is the build documented by Rad Sled. The concept is the design direction, not that implementation.",
+        ],
+      },
+      {
+        heading: "How it is put together",
+        paragraphs: [
+          "Webflow for the marketing pages and the collection layouts, Finsweet Attributes where a list needs to filter without a custom app, and Figma for the design. HTML, CSS, and JavaScript cover what the visual system cannot.",
+          "Type, grid, and the product photograph do the selling. Motion is there to move between pieces, not to introduce the logo again.",
+        ],
+      },
+      {
+        heading: "The line I would not cross",
+        paragraphs: [
+          "A beautiful page that hides the collection is a lookbook, not a store. The brand can be quiet and still say what is for sale.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "mcmullen",
+    index: "07",
+    title: "McMullen Interiors",
+    org: "McMullen Interiors",
+    role: "Webflow",
+    period: "Concept",
+    summary:
+      "Webflow concept for a bespoke interiors studio: project galleries, services, and a project inquiry.",
+    lede: "McMullen Interiors designs and builds fitted furniture. A prospect needs the craft in pictures, the kind of work the studio takes, and a short path to an inquiry.",
+    tags: ["Webflow", "CMS", "Portfolio", "Interiors"],
+    flow: ["Project", "Gallery", "Service", "Inquire"],
+    image: "/work/mcmullen.jpg",
+    imageAlt:
+      "Line drawing of the McMullen Interiors homepage, with a living room, category tiles, and featured projects.",
+    liveShots: [
+      {
+        src: "/work/mcmullen-home.jpg",
+        alt: "McMullen Interiors homepage with photographs of fitted cabinets, wardrobes, and the workshop.",
+      },
+      {
+        src: "/work/mcmullen-work.jpg",
+        alt: "McMullen Interiors work gallery with three fitted-furniture projects in London homes.",
+      },
+    ],
+    links: [{ label: "mcmulleninteriors.co.uk", href: "https://www.mcmulleninteriors.co.uk/" }],
+    sections: [
+      {
+        heading: "The problem",
+        paragraphs: [
+          "An interiors studio is judged on rooms it has already finished. A homepage of adjectives does less than six photographs of alcoves, wardrobes, and the workshop.",
+          "The inquiry comes after the pictures. If the form is a treasure hunt, the project stays a gallery.",
+        ],
+      },
+      {
+        heading: "What I took on",
+        paragraphs: [
+          "A Webflow portfolio concept for mcmulleninteriors.co.uk. Project galleries, service pages for furniture and interiors, and an inquiry. The CMS is the part that matters: a new project should be a new entry, not a new template.",
+          "The drawing is the redesign. The live site is the studio’s published work. I describe the concept and what the public site shows.",
+        ],
+      },
+      {
+        heading: "How it is put together",
+        paragraphs: [
+          "Webflow and the Webflow CMS, designed in Figma, with HTML, CSS, and JavaScript for layout and small interactions. Galleries, service pages, and the inquiry share components.",
+          "The page structure is ordinary on purpose: home, projects, services, about, journal. That is what a person and a search engine can both follow.",
+        ],
+      },
+      {
+        heading: "The line I would not cross",
+        paragraphs: [
+          "A portfolio that implies a finished room the studio did not build will be caught by the first site visit. The gallery shows the work. It does not borrow someone else’s.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "serenima",
+    index: "08",
     title: "Serenima",
     org: "Psycho-Tec Systems",
     role: "Founder and engineer",
@@ -282,7 +506,7 @@ export const studies: Study[] = [
   },
   {
     slug: "retrieval",
-    index: "05",
+    index: "09",
     title: "Retrieval for operations",
     org: "D'Vinci Group",
     role: "Staff Software Engineer",
@@ -325,7 +549,7 @@ export const studies: Study[] = [
   },
   {
     slug: "platforms",
-    index: "06",
+    index: "10",
     title: "Account and subscription platforms",
     org: "Accenture",
     role: "Senior Software Engineer",
@@ -368,7 +592,7 @@ export const studies: Study[] = [
   },
   {
     slug: "legal-analysis",
-    index: "07",
+    index: "11",
     title: "Legal document analysis",
     org: "Public repository",
     role: "Engineer",
@@ -410,7 +634,7 @@ export const studies: Study[] = [
   },
   {
     slug: "neural-reels",
-    index: "08",
+    index: "12",
     title: "Neural Reels",
     org: "Public repository",
     role: "Engineer",
@@ -452,7 +676,7 @@ export const studies: Study[] = [
   },
   {
     slug: "chain-agent",
-    index: "09",
+    index: "13",
     title: "Blockchain AI agent",
     org: "Public repository",
     role: "Engineer",
@@ -494,7 +718,7 @@ export const studies: Study[] = [
   },
   {
     slug: "chess-ai",
-    index: "10",
+    index: "14",
     title: "Chess",
     org: "Public repository",
     role: "Engineer",
@@ -535,7 +759,7 @@ export const studies: Study[] = [
   },
   {
     slug: "qubic-wallet",
-    index: "11",
+    index: "15",
     title: "Qubic wallet connect",
     org: "Public repository",
     role: "Engineer",
@@ -580,7 +804,7 @@ export const studies: Study[] = [
   },
   {
     slug: "travel-booking",
-    index: "12",
+    index: "16",
     title: "Travel booking agents",
     org: "Public repository",
     role: "Engineer",
@@ -628,7 +852,7 @@ export const practice = [
   },
   {
     title: "E-commerce and CMS",
-    text: "Shopify, WordPress, and WooCommerce. Catalogs, carts, memberships, and the admin that keeps a store current. Multi-brand marketplaces and single-brand storefronts.",
+    text: "Shopify, WordPress, WooCommerce, and Webflow. Catalogs, carts, memberships, and the admin that keeps a store current. Multi-brand marketplaces and single-brand storefronts.",
   },
   {
     title: "Custom platforms",
@@ -684,7 +908,7 @@ export const stack = [
   },
   {
     label: "Commerce",
-    items: ["Shopify", "WooCommerce", "WordPress"],
+    items: ["Shopify", "WooCommerce", "WordPress", "Webflow"],
   },
   {
     label: "Services",
